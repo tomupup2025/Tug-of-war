@@ -1,0 +1,5 @@
+{
+  "name": "Tug of War: Battle Link",
+  "description": "A multiplayer-style motion-controlled tug of war game. Connect via simulated Bluetooth, choose teams, and shake your phone to win!",
+  "requestFramePermissions": []
+}
