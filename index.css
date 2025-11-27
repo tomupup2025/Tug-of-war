@@ -1,0 +1,21 @@
+/* 基础重置 + 游戏核心样式 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+#root {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: #0f172a;
+}
+.team-a { background-color: #ef4444; }
+.team-b { background-color: #3b82f6; }
+.tug-rope { height: 8px; border-radius: 4px; position: relative; overflow: hidden; }
+.btn { padding: 0.75rem 1.5rem; border: none; border-radius: 0.5rem; font-weight: 600; cursor: pointer; transition: transform 0.2s; }
+.btn:hover { transform: scale(1.05); }
+.status-text { font-size: 1.25rem; font-weight: 600; margin-bottom: 1rem; text-align: center; }
